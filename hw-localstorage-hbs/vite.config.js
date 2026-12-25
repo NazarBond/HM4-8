@@ -1,8 +1,7 @@
-
 import { defineConfig } from "vite";
 
 export default defineConfig({
-  base: "./",
+  base: "/<repo-name>/",
   build: {
     outDir: "dist",
     emptyOutDir: true,
