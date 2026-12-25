@@ -1,9 +1,13 @@
-<ul class="product-list">
-  {{#each this}}
-    <li class="product-item">
-      <h2 class="name">{{name}}</h2>
-      <p class="price">Price: {{price}}</p>
-      <p class="description">{{description}}</p>
-    </li>
-  {{/each}}
-</ul>
+{{#if items.length}}
+  <ul class="products-grid">
+    {{#each items}}
+      <li class="product-item">
+        <strong>{{this.name}}</strong>
+        <span>{{this.price}} грн</span>
+        <p>{{this.description}}</p>
+      </li>
+    {{/each}}
+  </ul>
+{{else}}
+  <p class="muted">Нічого не знайдено</p>
+{{/if}}

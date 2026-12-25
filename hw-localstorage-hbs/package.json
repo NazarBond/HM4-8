@@ -1,7 +1,8 @@
 {
-  "name": "hw-localstorage-hbs",
-  "version": "1.0.0",
+  "name": "hm4-8",
   "private": true,
+  "version": "1.0.0",
+  "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

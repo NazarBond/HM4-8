@@ -1,32 +1,38 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uk">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Закладки, Форма та Продукти</title>
-  <link rel="stylesheet" href="./styles.css" />
-</head>
-<body>
-  <div class="container" id="bookmarkApp">
-    <h1>Закладки</h1>
-    <input type="text" id="bookmarkInput" placeholder="URL" />
-    <button id="addBookmarkBtn" type="button">Додати</button>
-    <ul id="bookmarkList"></ul>
-  </div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HM4-8 — Закладки, Форма, Продукти</title>
+  </head>
+  <body>
+    <main class="page">
+      <section class="card">
+        <h1>Закладки</h1>
+        <form id="bookmark-form" class="row">
+          <input id="bookmark-url" type="text" placeholder="https://example.com" required />
+          <button type="submit">Додати</button>
+        </form>
+        <ul id="bookmark-list" class="list"></ul>
+      </section>
 
-  <div class="container" id="formApp">
-    <h1>Форма</h1>
-    <input type="text" id="username" placeholder="Логін" autocomplete="username" />
-    <input type="password" id="password" placeholder="Пароль" autocomplete="current-password" />
-    <button id="saveBtn" type="button">Зберегти</button>
-    <p id="formStatus" aria-live="polite"></p>
-  </div>
+      <section class="card">
+        <h1>Форма</h1>
+        <form id="auth-form" class="stack">
+          <input id="auth-login" type="text" placeholder="Логін" autocomplete="username" />
+          <input id="auth-password" type="password" placeholder="Пароль" autocomplete="current-password" />
+          <button type="submit">Зберегти</button>
+          <p id="auth-status" class="status"></p>
+        </form>
+      </section>
 
-  <div class="container" id="productsApp">
-    <h1>Продукти</h1>
-    <div id="app"></div>
-  </div>
+      <section class="card">
+        <h1>Продукти</h1>
+        <input id="product-search" type="search" placeholder="Пошук за назвою або описом..." />
+        <div id="products-root"></div>
+      </section>
+    </main>
 
-  <script type="module" src="./src/index.js"></script>
-</body>
+    <script type="module" src="/src/main.js"></script>
+  </body>
 </html>

@@ -1,20 +1,6 @@
 export const products = [
-  {
-    id: 1,
-    name: 'Mechanical Keyboard',
-    price: '$85',
-    description: 'Compact 75% wireless keyboard with tactile switches.',
-  },
-  {
-    id: 2,
-    name: 'Wireless Mouse',
-    price: '$45',
-    description: 'Ergonomic mouse with adjustable DPI up to 16000.',
-  },
-  {
-    id: 3,
-    name: 'USB-C Hub',
-    price: '$35',
-    description: '7-in-1 adapter with HDMI 4K, PD charging, and SD reader.',
-  },
+  { id: 1, name: 'Ноутбук', price: 28000, description: 'Легкий ноутбук для роботи та навчання' },
+  { id: 2, name: 'Мишка', price: 950, description: 'Бездротова ергономічна мишка' },
+  { id: 3, name: 'Клавіатура', price: 2100, description: 'Механічна клавіатура з підсвіткою' },
+  { id: 4, name: 'Монітор', price: 8900, description: '27 дюймів IPS Full HD' }
 ];

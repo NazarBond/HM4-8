@@ -1,4 +1,4 @@
-name: Deploy Vite to GitHub Pages
+name: Deploy HM4-8 to GitHub Pages
 
 on:
   push:
@@ -21,8 +21,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-          cache: npm
-      - run: npm ci
+      - run: npm install
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
