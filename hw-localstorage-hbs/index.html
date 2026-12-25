@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Закладки та Форма</title>
+  <title>Закладки, Форма та Продукти</title>
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -19,6 +19,7 @@
     <input type="text" id="username" placeholder="Логін" autocomplete="username" />
     <input type="password" id="password" placeholder="Пароль" autocomplete="current-password" />
     <button id="saveBtn" type="button">Зберегти</button>
+    <p id="formStatus" aria-live="polite"></p>
   </div>
 
   <div class="container" id="productsApp">
@@ -26,8 +27,6 @@
     <div id="app"></div>
   </div>
 
-  <script type="module" src="./src/bookmarks.js"></script>
-<script type="module" src="./src/form.js"></script>
-<script type="module" src="./src/index.js"></script>
+  <script type="module" src="./src/index.js"></script>
 </body>
 </html>
